@@ -12,11 +12,30 @@ license: mit
 short_description: Multi-agent equity analyst — 5 specialists + supervisor.
 ---
 
+<div align="center">
+
 # MarketMind v2 — Multi-Agent Equity Analyst
+
+**Enter a ticker, get an institutional-style equity report: five specialist agents in parallel, a QA supervisor, and a verdict with conviction and confidence.**
+
+[![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Live%20demo-Hugging%20Face%20Space-ffcc4d)](https://huggingface.co/spaces/alanvaa/Autonomous_Financial_Analyst)
+![Python](https://img.shields.io/badge/python-3.12-3776ab?logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-0.3.7-1c3c3c?logo=langchain&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-Sonnet%204.6%20%2B%20Haiku%204.5-d97757?logo=anthropic&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-5.x-f97316?logo=gradio&logoColor=white)
+![Data](https://img.shields.io/badge/data-SEC%20EDGAR%20%C2%B7%20yfinance%20%C2%B7%20FRED%20%C2%B7%20Tavily-555)
+
+[Live demo](#live-demo) · [How it works](#what-it-does) · [Architecture](#architecture) · [Specialists](#specialists) · [Quick start](#quick-start-local) · [API keys](#api-keys) · [Disclaimer](#disclaimer)
+
+</div>
+
+---
 
 A deterministic, structured equity analysis pipeline that runs five domain specialists
 in parallel via LangGraph fan-out/fan-in and assembles a sectioned markdown report with
 a verdict, conviction level, and confidence score.
+
+> **Educational and research use only — not financial advice.** See the [disclaimer](#disclaimer).
 
 ## Live demo
 
@@ -93,12 +112,12 @@ The final report contains these sections in order:
 | Python | 3.12 (pinned) |
 | LangGraph | 0.3.7 |
 | Anthropic Claude | Sonnet 4.6 (reasoning) + Haiku 4.5 (fast sentiment scoring) |
-| yfinance | ≥ 0.2.40, < 0.2.50 |
+| yfinance | ≥ 1.3.0, < 2.0 (with `curl_cffi`) |
 | Tavily | BYO key |
 | SEC EDGAR | Raw `requests` + BeautifulSoup; no third-party EDGAR library |
 | FRED | Raw `requests` (no fredapi dep); BYO key, optional |
 | Fear & Greed | `alternative.me` public endpoint, no key |
-| Gradio | 4.44.1 |
+| Gradio | ≥ 5.0, < 6.0 (HF Space SDK 5.50.0) |
 
 ## Quick start (local)
 
@@ -203,4 +222,10 @@ Use at your own risk. No warranty of any kind is provided.
 
 ---
 
-Detailed design: `docs/superpowers/specs/2026-05-01-marketmind-v2-design.md`
+Detailed design: [`docs/superpowers/specs/2026-05-01-marketmind-v2-design.md`](docs/superpowers/specs/2026-05-01-marketmind-v2-design.md)
+
+<div align="center">
+
+**Author:** Alan Vazquez, CFA ([@alanvaa06](https://github.com/alanvaa06))
+
+</div>
